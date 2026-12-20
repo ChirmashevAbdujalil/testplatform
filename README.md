@@ -4,7 +4,7 @@ HTML, CSS va JavaScript’da yozilgan, serversiz ishlaydigan test platformasi.
 Savollar `sources/` papkadagi Word fayllardan olingan: **1788 ta savol, 9 ta bo‘lim**
 (fayldagi `+` belgili variant — to‘g‘ri javob):
 - `Test_savollari_toplami.docx` — 1–7-bo‘limlar, 1589 ta savol;
-- `Test_savollari_chiqish_tayyor.docx` — 8-bo‘lim “Chiqish test savollari”, 130 ta savol;
+- `Test_savollari_chiqish_tayyor.docx` — 8-bo‘lim “Aralash testlar”, 130 ta savol;
 - `Boshqaruv_psixologiyasi_test.docx` — 9-bo‘lim “Boshqaruv psixologiyasi va liderlik”, 69 ta savol.
 
 ## Ishga tushirish
@@ -26,7 +26,7 @@ Savollar `sources/` papkadagi Word fayllardan olingan: **1788 ta savol, 9 ta bo�
 Word fayllarni o‘zgartirsangiz, savollarni qayta yarating:
 
 ```bash
-python3 tools/docx_to_questions.py questions.js sources/Test_savollari_toplami.docx "sources/Test_savollari_chiqish_tayyor.docx::Chiqish test savollari" sources/Boshqaruv_psixologiyasi_test.docx
+python3 tools/docx_to_questions.py questions.js sources/Test_savollari_toplami.docx "sources/Test_savollari_chiqish_tayyor.docx::Aralash testlar" sources/Boshqaruv_psixologiyasi_test.docx
 ```
 
 `fayl.docx::Nom` ko‘rinishida berilgan fayldagi hamma savollar “Nom” degan bitta bo‘limga birlashtiriladi.

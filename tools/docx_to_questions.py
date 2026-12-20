@@ -2,7 +2,7 @@
 
 Ishlatish:
     python3 tools/docx_to_questions.py questions.js "Test_savollari_toplami.docx" \
-        "Test_savollari_chiqish_tayyor.docx::Chiqish test savollari"
+        "Test_savollari_chiqish_tayyor.docx::Aralash testlar"
 
 Bir nechta fayl berish mumkin. "fayl.docx::Nom" ko'rinishida berilsa, shu fayldagi
 barcha savollar "Nom" degan bitta bo'limga birlashtiriladi (raqamlar ketma-ket).
