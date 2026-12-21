@@ -41,3 +41,5 @@ Yangi fayl qo‘shish uchun uni buyruq oxiriga qo‘shing.
 | `questions.js` | Savollar bazasi (avtomatik yaratilgan) |
 | `tools/docx_to_questions.py` | .docx → questions.js konvertori |
 | `sources/` | Asl Word fayllar |
+| `Barcha_test_savollari.docx` | Hamma savollar bitta Word faylda, to‘g‘ri javob oldida “+” |
+| `tools/questions_to_docx.py` | questions.js → Word fayl (`python3 tools/questions_to_docx.py questions.js Barcha_test_savollari.docx`) |
